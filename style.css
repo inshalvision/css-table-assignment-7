@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f9f9f9;        
+    }
+
+h1 {
+    color: orange;
+    margin-top: 20px;
+}
+.subtitle {
+    color: purple;
+}
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+th{
+    background-color:green;
+    color:black;
+    padding: 10px;
+
+}
+
+td{
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+.footer{
+    margin-top: 20px;
+    color: green;
+}
